@@ -1,0 +1,6 @@
+url: https://github.com/xiaofang1998/dsh-automation-run-settings
+name: xiaofang1998/dsh-automation-run-settings
+category: workflow
+description:
+  en: Set the model, reasoning effort, access mode, agent preset and conversation reuse policy for each DSH scheduled task.
+  zh: 为每条 DSH 自动化任务单独选择模型、思考强度、访问模式、Agent 预设和会话复用方式。
